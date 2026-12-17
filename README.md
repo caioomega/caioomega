@@ -11,7 +11,6 @@
   <a href="https://caiohilariomega.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/caio-hil%C3%A1rio-mega-51a047349"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://instagram.com/cmega.dev"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://wa.me/19997137010"><img src="https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
   <a href="https://github.com/caioomega"><img src="https://img.shields.io/github/followers/caioomega?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&labelColor=000000&color=3B82F6"/></a>
 </p>
 
