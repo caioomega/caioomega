@@ -4,6 +4,12 @@
 </p>
 
 <p align="center">
+  <a href="https://caiohilariomega.vercel.app">
+    <img src="./assets/hero.gif" width="100%" alt="Hero do portfólio de Caio Hilário Mega"/>
+  </a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&lines=Do+design+ao+deploy.;Produtos+que+resolvem+problemas+reais.;Monitoramento+industrial+preditivo.;Gest%C3%A3o+rural+na+palma+da+m%C3%A3o." alt="Typing SVG"/>
 </p>
 
